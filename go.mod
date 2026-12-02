@@ -1,6 +1,6 @@
 module github.com/jxsl13/osfs
 
-go 1.21.0
+go 1.26.11
 
 require (
 	github.com/hectane/go-acl v0.0.0-20230122075934-ca0b05cb1adb
